@@ -1,0 +1,13 @@
+Index: policorp/po/pt_BR.po
+===================================================================
+--- policorp.orig/po/pt_BR.po
++++ policorp/po/pt_BR.po
+@@ -30,7 +30,7 @@ msgstr ""
+ #: src/photos-application.c:3030 src/photos-embed.c:822
+ #: src/photos-main-window.c:437 src/photos-search-type-manager.c:101
+ msgid "Photos"
+-msgstr "Fotos"
++msgstr "Gerenciador de Fotos"
+ 
+ #: data/org.gnome.Photos.appdata.xml.in:8 src/photos-main-window.c:457
+ msgid "Access, organize and share your photos on GNOME"

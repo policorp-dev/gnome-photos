@@ -1,3 +1,4 @@
 90_drop-onlyshowin.patch
 dlna-Don-t-show-a-warning-if-dleyna-isn-t-installed.patch
 Disable-photos-test-pipeline.patch
+change-name-in-desktop.patch
