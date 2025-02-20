@@ -1,0 +1,79 @@
+Source: gnome-photos
+Section: gnome
+Priority: optional
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Uploaders: Iain Lane <laney@debian.org>, Jeremy Bicha <jbicha@ubuntu.com>, Laurent Bigonville <bigon@debian.org>
+Build-Depends: debhelper-compat (= 13),
+               dh-sequence-gnome,
+               gsettings-desktop-schemas-dev,
+               itstool,
+               libbabl-dev,
+               libcairo2-dev (>= 1.14.0),
+               libdazzle-1.0-dev (>= 3.26.0),
+               libgdk-pixbuf-2.0-dev (>= 2.36.8),
+               libgegl-dev (>= 1:0.4.0),
+               libgeocode-glib-dev (>= 3.26.3),
+               libgexiv2-dev (>= 0.14.0),
+               libglib2.0-dev (>= 2.62.0),
+               libgoa-1.0-dev (>= 3.45.1),
+               libhandy-1-dev (>= 1.1.90),
+               libjpeg-dev,
+               libpng-dev (>= 1.6),
+               libportal-gtk3-dev,
+               librsvg2-common:native,
+               libgtk-3-dev (>= 3.22.16),
+               libtracker-sparql-3.0-dev,
+               libwnck-3-dev,
+               meson (>= 0.60.0),
+Standards-Version: 4.6.2
+X-Ubuntu-Use-Langpack: yes
+Rules-Requires-Root: no
+Vcs-Browser: https://salsa.debian.org/gnome-team/gnome-photos
+Vcs-Git: https://salsa.debian.org/gnome-team/gnome-photos.git
+Homepage: https://wiki.gnome.org/Apps/Photos
+
+Package: gnome-photos
+Architecture: any
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+         tracker (>= 3.0),
+         tracker-extract  (>= 3.0),
+Recommends: gvfs-fuse,
+Description: application to access, organize and share your photos with GNOME
+ GNOME Photos is designed to fulfill your needs to:
+  - View local and online/cloud collections
+  - View photos on attached devices
+  - View photos on DLNA media servers
+  - See new photos shared by friends
+  - View full screen slideshows
+  - Share photos
+  - Upload photos
+  - Set as background
+  - Select favorites
+  - Very basic manipulation: Crop, Enhance, Combine into an Album
+
+Package: gnome-photos-tests
+Architecture: any
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+         gir1.2-glib-2.0,
+         gnome-photos (= ${binary:Version}),
+         python3,
+         python3-dogtail,
+         python3-gi,
+         python3-pyatspi
+Description: app to access, organize and share your photos - installed tests
+ GNOME Photos is designed to fulfill your needs to:
+  - View local and online/cloud collections
+  - View photos on attached devices
+  - View photos on DLNA media servers
+  - See new photos shared by friends
+  - View full screen slideshows
+  - Share photos
+  - Upload photos
+  - Set as background
+  - Select favorites
+  - Very basic manipulation: Crop, Enhance, Combine into an Album
+ .
+ This package contains test programs, designed to be run as part of a
+ regression testsuite.

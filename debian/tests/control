@@ -1,0 +1,2 @@
+Tests: installed-tests
+Depends: gnome-photos-tests, dbus (>= 1.8), gnome-desktop-testing, xauth, xvfb

@@ -1,0 +1,5 @@
+usr/bin
+usr/lib
+usr/libexec/gnome-photos-thumbnailer
+usr/share/[a-hj-z]*
+usr/share/icons

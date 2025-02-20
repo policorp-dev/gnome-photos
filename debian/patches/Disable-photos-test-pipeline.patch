@@ -1,0 +1,22 @@
+From: Bastian Germann <bage@debian.org>
+Date: Fri, 3 Jan 2025 20:32:59 +0100
+Subject: Disable photos-test-pipeline
+
+---
+ tests/unit/meson.build | 3 ---
+ 1 file changed, 3 deletions(-)
+
+diff --git a/tests/unit/meson.build b/tests/unit/meson.build
+index 600af1bc..ed0b3f4c 100644
+--- a/tests/unit/meson.build
++++ b/tests/unit/meson.build
+@@ -16,9 +16,6 @@ tests = {
+     'dependencies': [babl_dep, gdk_pixbuf_dep, gegl_dep, gio_dep, gio_unix_dep, glib_dep, libgnome_photos_dep],
+     'suite' : 'slow',
+   },
+-  'photos-test-pipeline': {
+-    'dependencies': [gdk_pixbuf_dep, gegl_dep, gio_dep, gio_unix_dep, glib_dep, libgnome_photos_dep],
+-  },
+ }
+
+ test_data = [
